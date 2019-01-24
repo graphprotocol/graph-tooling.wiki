@@ -5,8 +5,8 @@ This page collects detailed instructions for installing `graph-cli` on various o
 ```bash
 dnf install -y gcc-c++ make libsecret-devel git
 curl --silent --location https://rpm.nodesource.com/setup_11.x | bash -
-curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo | \
-    tee /etc/yum.repos.d/yarn.repo
+curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo \
+    | tee /etc/yum.repos.d/yarn.repo
 dnf install -y yarn
 yarn global add @graphprotocol/graph-cli
 ```
